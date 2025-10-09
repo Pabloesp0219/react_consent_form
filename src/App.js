@@ -7,6 +7,11 @@ const App = () => {
   const [autoConsentDeclined, setAutoConsentDeclined] = useState(false);
 
   const handleSubmit = () => {
+    // Show alert with checkbox states
+    alert(
+      `Checkbox States:\nAccepted: ${autoConsentAccepted}\nDeclined: ${autoConsentDeclined}`
+    );
+
     if (autoConsentAccepted || autoConsentDeclined) {
       console.log("Consent recorded:", {
         accepted: autoConsentAccepted,
