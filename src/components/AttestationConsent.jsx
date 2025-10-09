@@ -15,7 +15,7 @@ const styles = (theme) => ({
 
 const AttestationConsent = ({ classes, ...props }) => {
   return (
-    <div style={{ padding: "20px", maxWidth: "800px", margin: "0 auto" }}>
+    <div style={{ padding: "10px", maxWidth: "800px", margin: "0 auto" }}>
       <h2>Attestation Consent Form</h2>
       <label>
         I authorize Nevro's Patient Access Program or its affiliated companies,

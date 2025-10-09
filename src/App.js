@@ -21,38 +21,38 @@ const App = () => {
       <header
         style={{
           backgroundColor: "#00b6ee",
-          padding: "20px",
+          padding: "15px 20px",
           color: "white",
-          marginBottom: "20px",
+          marginBottom: "15px",
         }}
       >
-        <h1>Consent Form Demo</h1>
+        <h1 style={{ margin: "0", fontSize: "28px" }}>Consent Form Demo</h1>
       </header>
 
-      <div style={{ padding: "20px" }}>
-        <h2>Provider Attestation</h2>
+      <div style={{ padding: "0 20px" }}>
+        <h2 style={{ marginBottom: "15px", fontSize: "22px" }}>
+          Provider Attestation
+        </h2>
 
-        <div style={{ display: "flex", gap: "40px", alignItems: "flex-start" }}>
-          {/* Left column - Submit button */}
-          <div style={{ flex: "0 0 auto", marginTop: "20px" }}>
-            <button
-              onClick={handleSubmit}
-              style={{
-                padding: "12px 24px",
-                fontSize: "16px",
-                backgroundColor: "#00b6ee",
-                color: "white",
-                border: "none",
-                borderRadius: "4px",
-                cursor: "pointer",
-              }}
-            >
-              Submit Attestation
-            </button>
-          </div>
-
-          {/* Right column - Consent form */}
-          <div style={{ flex: "1" }}>
+        {/* Centered container for form content */}
+        <div
+          style={{
+            maxWidth: "800px",
+            margin: "0 auto",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "flex-start",
+          }}
+        >
+          {/* Consent form */}
+          <div
+            style={{
+              width: "100%",
+              fontSize: "15px",
+              lineHeight: "1.5",
+              marginBottom: "15px",
+            }}
+          >
             <DynamicConsentLoader
               attestationConsentFile="AttestationConsent"
               autoConsentAccepted={autoConsentAccepted}
@@ -62,6 +62,24 @@ const App = () => {
               isViewMode={false}
             />
           </div>
+
+          {/* Submit button aligned with form content */}
+          <button
+            onClick={handleSubmit}
+            style={{
+              padding: "10px 20px",
+              fontSize: "15px",
+              backgroundColor: "#00b6ee",
+              color: "white",
+              border: "none",
+              borderRadius: "4px",
+              cursor: "pointer",
+              marginTop: "10px",
+              marginLeft: "10px",
+            }}
+          >
+            Submit Attestation
+          </button>
         </div>
       </div>
     </div>
